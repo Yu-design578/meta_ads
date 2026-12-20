@@ -17,14 +17,41 @@ body {
   max-width: 680px;
   margin: 0 auto;
   background-color: #fff;
-  padding: 36px 28px;
   border-radius: 8px;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  overflow: hidden; /* バナー画像の角を枠に合わせて丸くする */
+}
+
+/* ヘッドバナー画像 */
+.hero-banner {
+  width: 100%;
+  background-color: #e9ecef;
+}
+
+.hero-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 記事本文の余白 */
+.article {
+  padding: 32px 28px 36px;
 }
 
 .article p {
   margin: 0 0 22px;
   font-size: 16px;
+}
+
+/* 小見出し */
+.section-title {
+  font-size: 20px;
+  line-height: 1.4;
+  color: #1f2d3d;
+  border-left: 5px solid #06c755;
+  padding: 4px 0 4px 12px;
+  margin: 36px 0 18px;
 }
 
 /* 冒頭の悩み枠 */
@@ -57,7 +84,7 @@ body {
   border: 1px solid #dbe7f0;
   border-radius: 8px;
   padding: 20px 22px;
-  margin: 28px 0;
+  margin: 32px 0;
 }
 
 .qa-box .qa-q {
@@ -88,24 +115,31 @@ body {
 .present-list {
   list-style: none;
   padding: 16px 20px;
-  margin: 16px 0 24px;
+  margin: 16px 0 14px;
   background-color: #fff;
   border-radius: 6px;
   text-align: left;
 }
 
 .present-list li {
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   font-weight: bold;
+  line-height: 1.6;
 }
 
 .present-list li:last-child {
   margin-bottom: 0;
 }
 
+.period {
+  font-weight: bold;
+  color: #d9534f;
+  margin-bottom: 18px !important;
+}
+
 .cta-sub {
   font-size: 15px;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 /* LINE登録ボタン */
@@ -128,13 +162,20 @@ body {
   opacity: 0.9;
 }
 
-/* スマホ向けの余白調整 */
+/* スマホ向けの余白・文字サイズ調整 */
 @media (max-width: 600px) {
   body {
-    padding: 12px 10px;
+    padding: 0;
   }
   .container {
-    padding: 24px 18px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .article {
+    padding: 24px 18px 32px;
+  }
+  .section-title {
+    font-size: 18px;
   }
   .article p {
     font-size: 15px;
