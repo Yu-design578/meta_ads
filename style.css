@@ -150,7 +150,7 @@ body {
   border-radius: 8px;
   padding: 24px 22px;
   margin: 24px 0;
-  text-align: center;
+  text-align: left;
 }
 
 .future-box p:last-child {
@@ -173,7 +173,7 @@ body {
   border-radius: 10px;
   padding: 28px 22px;
   margin-top: 36px;
-  text-align: center;
+  text-align: left;
 }
 
 .cta-title {
