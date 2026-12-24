@@ -79,21 +79,20 @@ body {
   font-size: 16px;
 }
 
-.intro-box .lead {
+.article .intro-box .lead {
   font-size: 17px;
   text-align: center;
   margin: 16px 0 0;
 }
 
 /* 注釈テキスト */
-.note {
+.article .note {
   font-size: 12px;
   color: #777;
-  margin-top: -12px !important;
-  margin-bottom: 24px !important;
+  margin: -12px 0 24px;
 }
 
-/* 画像プレースホルダー（本番画像に差し替える用） */
+/* 画像ボックス */
 .image-box {
   margin: 24px 0;
   text-align: center;
@@ -132,14 +131,14 @@ body {
   margin-bottom: 20px;
 }
 
-.qa-q {
+.article .qa-item .qa-q {
   font-weight: bold;
   color: #1f5f8b;
   font-size: 17px;
-  margin-bottom: 10px !important;
+  margin-bottom: 10px;
 }
 
-.qa-item p:last-child {
+.article .qa-item p:last-child {
   margin-bottom: 0;
 }
 
@@ -153,7 +152,7 @@ body {
   text-align: left;
 }
 
-.future-box p:last-child {
+.article .future-box p:last-child {
   margin-bottom: 0;
 }
 
@@ -173,12 +172,13 @@ body {
   border-radius: 10px;
   padding: 28px 22px;
   margin-top: 36px;
-  text-align: left;
+  text-align: center;
 }
 
-.cta-title {
+.article .cta-title {
   font-size: 18px;
   margin-bottom: 18px;
+  text-align: left;
 }
 
 .present-list {
@@ -210,11 +210,12 @@ body {
   padding-left: 16px;
 }
 
-.period {
+.article .period {
   font-size: 17px;
   color: #d9534f;
   font-weight: bold;
-  margin: 18px 0 20px !important;
+  margin: 18px 0 20px;
+  text-align: center;
 }
 
 /* LINE登録ボタン */
@@ -231,16 +232,18 @@ body {
   border-radius: 50px;
   box-shadow: 0 4px 0 #049a42;
   transition: opacity 0.2s;
+  text-align: center;
 }
 
 .cta-btn:hover {
   opacity: 0.9;
 }
 
-.cta-micro {
+.article .cta-micro {
   font-size: 13px;
   color: #555;
-  margin: 14px 0 0 !important;
+  margin: 14px 0 0;
+  text-align: center;
 }
 
 /* スマホ向けの調整 */
